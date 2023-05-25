@@ -1,3 +1,3 @@
 ![BRAF Factions Logo](https://i.imgur.com/9Ghf21m.png)
 # BRAF FACTIONS
-## BRAF Factions é um mod para o jogo Arma 3 que inclui facções extras ao BRAF Mod, mod destinado a representação das forças armadas brasileiras na plataforma, o repositório é destinado a servir de template para criação de mods tendo o BRAF como base, ou para desenvolvimento open source do próprio BRAF Faction. esta wiki é destina a prover instruções de como fazer isso.
+BRAF Factions é um mod para o jogo Arma 3 que inclui facções extras ao BRAF Mod, mod destinado a representação das forças armadas brasileiras na plataforma, o repositório é destinado a servir de template para criação de mods tendo o BRAF como base, ou para desenvolvimento open source do próprio BRAF Faction. esta wiki é destina a prover instruções de como fazer isso.
