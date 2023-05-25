@@ -1,4 +1,3 @@
-# Como contribuir para o BRAF Factions
 O BRAF Factions é uma porção do BRAF destinado a servir de template para mods que usem o BRAF como dependência e é desenvolvido em código aberto, ou seja, qualquer um pode contribuir com o seu desenvolvimento. O versionamento é feito pelo GitHub, este site em que você se encontra.
 
 Para começar, é preciso que você:
